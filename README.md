@@ -19,15 +19,22 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 
-<!-- <div className="relative">
-  <div className="h-[300vh]">
-   <RecruiterOne className="z-10" />
-<RecruiterOne className="z-20 " />
-<RecruiterOne className="z-30" />
-  </div>
-</div> -->
+ <div className="flex justify-between items-end mb-8">
+          <div>
+            <h1 className="text-white text-[30px] lg:text-[44px]">
+              Tools we{" "}
+              <span className="bg-gradient-to-r from-[#D76D77] to-[#FFAF7B] bg-clip-text text-transparent">
+                trust
+              </span>
+            </h1>
 
-           <section className=' h-screen sticky top-0 flex items-center py-3 sm:py-0'>
+            <p className="text-[14px] lg:text-[18px] text-gray-300 max-w-[420px]">
+              Powerful tools and technologies I use in modern web development.
+            </p>
+          </div>
+
+          <img src={arrow} alt="" className="w-10 h-10 cursor-pointer" />
+        </div>
 
 
 
